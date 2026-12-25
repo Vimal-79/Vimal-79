@@ -1,11 +1,13 @@
 # 💫 About Me:
 
+<!--
 ### I’m currently working on
 Building a mini bank application using the following :- <br>
 Frontend - HTML,CSS, JavaScript, TailwindCSS, React, Next.js <br>
 UI Design - Figma, Canva, AI tools <br>
 Backend - Node.js, Express.js <br>
 Database - MongoDB & PostgreSQL <br>
+-->
 
 <!-- ## 🧠 Currently Learning
 - Advanced JavaScript & TypeScript  
@@ -40,6 +42,7 @@ Database - MongoDB & PostgreSQL <br>
 [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/29964034) 
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vk.the.great.78009@gmail.com) 
 [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/vimal_764)
+[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/channel/UCq9mW3liAOUVCLyvqfvgAlA)
 
 # 💻 Tech Stack:
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
